@@ -1,0 +1,132 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#edf2f8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+/* Grid container */
+.container{
+  width:1100px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-template-rows:auto auto;
+  gap:25px;
+}
+
+/* Base card style */
+.card{
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.1);
+  transition:0.3s ease;
+  position:relative;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* Profile section */
+.profile{
+  display:flex;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.profile img{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  margin-right:15px;
+  object-fit:cover;
+}
+
+.profile h4{
+  font-size:14px;
+  margin-bottom:3px;
+}
+
+.profile span{
+  font-size:12px;
+  opacity:0.7;
+}
+
+/* Typography */
+.card h2{
+  font-size:18px;
+  margin-bottom:15px;
+  line-height:1.4;
+}
+
+.card p{
+  font-size:13px;
+  line-height:1.6;
+  opacity:0.8;
+}
+
+/* Card Colors */
+.purple{
+  grid-column:1/3;
+  background:#733fc8;
+  color:white;
+}
+
+.dark{
+  background:#48556a;
+  color:white;
+}
+
+.white{
+  background:white;
+  color:#333;
+}
+
+.navy{
+  background:#19212e;
+  color:white;
+}
+
+/* Grid Positioning */
+.tall{
+  grid-column:4/5;
+  grid-row:1/3;
+}
+
+.wide{
+  grid-column:2/4;
+}
+
+/* Decorative corner profile image */
+.corner-img{
+  position:absolute;
+  top:20px;
+  right:20px;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:3px solid white;
+  object-fit:cover;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .container{
+    grid-template-columns:1fr;
+    width:90%;
+  }
+
+  .card{
+    grid-column:auto !important;
+    grid-row:auto !important;
+  }
+}
